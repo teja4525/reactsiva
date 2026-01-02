@@ -1,0 +1,130 @@
+/* ===== CONTACT FORM WRAPPER (Glass Card) ===== */
+.contact-box{
+  max-width: 560px;
+  margin: 60px auto;
+  padding: 28px 26px 30px;
+  border-radius: 24px;
+
+  background: linear-gradient(145deg,
+    rgba(255,255,255,.82),
+    rgba(240,242,255,.96)
+  );
+  backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 24px 80px rgba(99,102,241,.25),
+    0 0 0 2px rgba(99,102,241,.18);
+
+  animation: fadeUp .6s ease;
+}
+
+/* Title (optional if you add one) */
+.contact-title{
+  text-align:center;
+  margin-bottom: 12px;
+  font-weight: 900;
+  background: linear-gradient(145deg,#6366f1,#22c55e);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* ===== FORM GRID ===== */
+.contact-grid{
+  display: grid;
+  gap: 12px;
+}
+
+/* ===== INPUT GROUP ===== */
+.contact-field{
+  display:flex;
+  flex-direction:column;
+}
+
+.contact-field input,
+.contact-field textarea{
+  padding: 13px 12px;
+  border-radius: 16px;
+  border: 2px solid transparent;
+
+  background:
+    linear-gradient(#ffffff,#ffffff) padding-box,
+    linear-gradient(145deg,#6366f1,#22c55e) border-box;
+
+  box-shadow: 0 10px 35px rgba(0,0,0,.08);
+  outline:none;
+  font-size:14px;
+}
+
+/* Focus glow */
+.contact-field input:focus,
+.contact-field textarea:focus{
+  box-shadow:
+    0 0 0 2px rgba(99,102,241,.6),
+    0 20px 48px rgba(99,102,241,.28);
+  transform: scale(1.01);
+}
+
+/* Textarea */
+.contact-field textarea{
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Error text */
+.contact-error{
+  color:#ff5c5c;
+  font-size:12px;
+  margin-top:4px;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+.contact-btn{
+  margin-top: 6px;
+  padding: 12px 0;
+  border-radius: 18px;
+  border:none;
+  font-weight:900;
+
+  background: linear-gradient(145deg,#6366f1,#8b8df8,#22c55e);
+  color:#fff;
+
+  box-shadow: 0 16px 42px rgba(99,102,241,.45);
+  cursor:pointer;
+  transition:.25s;
+}
+
+.contact-btn:hover{
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 22px 60px rgba(99,102,241,.65);
+}
+
+/* ===== MOBILE OPTIMIZATION ===== */
+@media(max-width:768px){
+  .contact-box{
+    margin: 38px 14px;
+    padding: 22px;
+  }
+}
+
+/* ===== DARK THEME SUPPORT ===== */
+.dark .contact-box{
+  background: linear-gradient(145deg,
+    rgba(18,24,45,.88),
+    rgba(10,14,30,.95)
+  );
+  box-shadow:
+    0 26px 95px rgba(0,0,0,.65),
+    0 0 0 2px rgba(124,131,255,.28);
+}
+
+.dark .contact-field input,
+.dark .contact-field textarea{
+  background:
+    linear-gradient(#0f1428,#0f1428) padding-box,
+    linear-gradient(145deg,#7c83ff,#3ef68c) border-box;
+  color:#eef1ff;
+}
+
+.dark .contact-btn{
+  background: linear-gradient(145deg,#7c83ff,#9aa3ff,#3ef68c);
+}

@@ -1,0 +1,39 @@
+/* Section wrapper */
+.section{
+  position:relative;
+  overflow:hidden;
+  text-align:center;
+}
+
+/* Section waves */
+.section.wave::before,
+.section.wave::after{
+  content:"";
+  position:absolute;
+  left:0;
+  width:100%;
+  height:120px;
+  pointer-events:none;
+}
+
+.section.wave::before{
+  top:-1px;
+  background:radial-gradient(70% 60% at top,#d6dbff,transparent);
+}
+
+.section.wave::after{
+  bottom:-1px;
+  background:radial-gradient(70% 60% at bottom,#d6dbff,transparent);
+}
+
+/* Gradient accent section */
+.section.accent{
+  background:linear-gradient(145deg,#eef0ff,#cfd4ff);
+}
+
+/* Parallax section */
+.section.parallax{
+  background:linear-gradient(120deg,#2a2f60,#151a38);
+  color:#fff;
+  background-attachment:fixed;
+}
